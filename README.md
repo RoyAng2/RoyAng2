@@ -1,5 +1,11 @@
 <div align="center">
 
+<a href="https://archixrobotics.com">
+  <img src="./assets/archix_banner_header.png" alt="Archixrobotics — Autonomous AI, Edge Systems & Robotics" width="100%" />
+</a>
+
+<br />
+
 # Hi, I'm RoyAng 👋
 
 ### Founder & Lead Developer at [**ΛRCHIXROBOTICS**](https://archixrobotics.com) 🇲🇾
