@@ -14,7 +14,7 @@
 
 [![Website](https://img.shields.io/badge/Website-archixrobotics.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://archixrobotics.com)
 [![EduPy IDE](https://img.shields.io/badge/Try-EduPy_Cloud_IDE-10B981?style=for-the-badge&logo=python&logoColor=white)](https://edupy.archixrobotics.com)
-[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/eWeSeAn8hn)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZyaEFV2CsW)
 [![YouTube](https://img.shields.io/badge/YouTube-@RoyAng2-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RoyAng2)
 [![Email](https://img.shields.io/badge/Contact-Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:royang3828@gmail.com)
 
@@ -65,7 +65,7 @@ I lead **[ΛRCHIXROBOTICS](https://archixrobotics.com)**, a passionate student-l
 Interested in our projects, joining our team, or partnering with us to support student STEM & AI innovation?
 
 - 🌐 **Official Website:** [archixrobotics.com](https://archixrobotics.com)
-- 💬 **Discord Community:** [discord.gg/eWeSeAn8hn](https://discord.gg/eWeSeAn8hn)
+- 💬 **Discord Community:** [discord.gg/ZyaEFV2CsW](https://discord.gg/ZyaEFV2CsW)
 - 🧩 **Join the Team:** [archixrobotics.com/#join-us](https://archixrobotics.com/#join-us)
 - 🤝 **Partnerships & Sponsorships:** [archixrobotics.com/#contact](https://archixrobotics.com/#contact)
 - 📧 **Email:** [royang3828@gmail.com](mailto:royang3828@gmail.com)
